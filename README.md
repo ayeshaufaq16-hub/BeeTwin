@@ -120,3 +120,4 @@ BeeTwin is a working prototype.
 
 - Hive sensor data: Zhu Y. et al. (2024), [MSPB, version 1.1](https://doi.org/10.5281/zenodo.11398835), CC BY-NC 4.0. The raw data is not included here.
 - Bee detection: a pre-trained model using the [Honey Bee dataset](https://universe.roboflow.com/yolov8-xcnbl/honey-bee-k90p8) on Roboflow Universe, CC BY 4.0.
+- 3D hive: ["Beehive box"](https://sketchfab.com/3d-models/beehive-box-79e7f4b1d2db4e72bb51c804683da6bd) by [blenderboom](https://sketchfab.com/blenderboom), [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/).
