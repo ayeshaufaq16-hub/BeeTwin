@@ -1,0 +1,9 @@
+.DS_Store
+
+# Local Python environment
+venv/
+.venv/
+
+# Large local training data
+raw_data/*.csv
+*.html

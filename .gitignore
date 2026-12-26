@@ -1,0 +1,26 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.keystore
+key.properties
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+build/
+.dart_tool/
+.gradle/
+Pods/
+xcuserdata/
+local.properties
+Generated.xcconfig
+flutter_export_environment.sh
+ephemeral/
+.flutter-plugins-dependencies
+*.backup
+# Large files kept outside the repository
+Backend/Media/*.mp4
+ModelTraining/raw_data/
